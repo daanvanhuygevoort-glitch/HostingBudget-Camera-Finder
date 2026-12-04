@@ -1,0 +1,45 @@
+HOSTINGBUDGET CAMERA FINDER — WINDOWS 10/11 64-BIT
+===================================================
+
+Dit pakket bouwt op een Windows-buildserver een zelfstandige EXE.
+Python hoeft NIET op jouw eigen pc geïnstalleerd te worden.
+
+WAT JE KRIJGT
+Na een geslaagde build staat in het downloadbare GitHub-artifact:
+HostingBudget Camera Finder.exe
+
+EENMALIG BOUWEN (zonder Python op je eigen pc)
+1. Ga naar https://github.com en log in of maak gratis een account.
+2. Klik rechtsboven op + en kies New repository.
+3. Repository name: HostingBudget-Camera-Finder
+4. Kies Public of Private en klik Create repository.
+5. Klik op 'Add file' > 'Upload files'.
+6. Pak deze ZIP eerst uit op je pc.
+7. Upload ALLE inhoud uit de uitgepakte map. Let op: ook de map .github
+   moet mee. De structuur moet in de repository zo zijn:
+     camera_finder.py
+     requirements.txt
+     LEESMIJ.txt
+     .github/workflows/build-windows.yml
+8. Klik op Commit changes.
+9. Open bovenaan Actions.
+10. Kies links 'Build HostingBudget Camera Finder for Windows'.
+11. Klik op Run workflow en daarna nogmaals op de groene knop.
+12. Wacht tot de workflow groen is. Open de run en download onderaan
+    Artifacts: HostingBudget-Camera-Finder-Windows-64bit.
+13. Pak dat artifact uit. Daarin staat HostingBudget Camera Finder.exe.
+
+GEBRUIK
+- Dubbelklik op HostingBudget Camera Finder.exe.
+- Klik op ZOEK CAMERA'S.
+- Selecteer een apparaat en klik op Livebeelden starten.
+- Voor Tapo moet het cameramodel RTSP ondersteunen en moet Camera-account
+  in de Tapo-app zijn ingeschakeld.
+
+BELANGRIJK
+- De scan werkt op het lokale netwerk waarop deze pc is aangesloten.
+- Een open netwerkpoort is niet automatisch een camera.
+- Niet elk Tapo-model ondersteunt RTSP/ONVIF.
+- Deze testversie gebruikt standaard RTSP-pad /stream1.
+- Gebruik dit alleen op je eigen netwerk en met camera's waarvoor je toegang hebt.
+- De EXE is in deze omgeving niet gecompileerd of op echte camera's getest.
